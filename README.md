@@ -101,6 +101,7 @@ Order distribution by city
 Orders trend by year
 
 Interactive slicers for city, restaurant, and order phase
+<img width="1305" height="733" alt="Recovery_Performance_Review" src="https://github.com/user-attachments/assets/0ccc4f3c-d689-4b3e-a7d9-a006bf864577" />
 
 Page 2: Customer & Order Analysis
 
@@ -113,6 +114,7 @@ Customer distribution by city and acquisition channel
 Ratings and sentiment overview
 
 Revenue contribution analysis
+<img width="1306" height="733" alt="Customer_and_Order_Insights" src="https://github.com/user-attachments/assets/defe9f02-956f-4b7c-8fbb-23b6de479caf" />
 
 Page 3: Operations & Delivery Performance
 
@@ -125,6 +127,27 @@ Cancelled orders by city
 Delivery time vs distance analysis
 
 Operational filters for city, restaurant, delivery partner, and order phase
+<img width="1308" height="734" alt="Delivery_and_Operational_Performance" src="https://github.com/user-attachments/assets/feac712d-879e-4b42-a241-3aa086faedd1" />
+
+## Page 4 focuses on customer trust and perception after the crisis.
+While earlier pages track revenue and operations, this page answers:
+
+“Are customers regaining confidence in QuickBite Express?”
+
+KPIs on This Page
+
+Average Rating
+Represents overall customer satisfaction based on post-order ratings.
+A decline indicates dissatisfaction during service issues, while improvement signals trust recovery.
+
+Average Sentiment Score
+Derived from customer reviews.
+Captures emotional response beyond star ratings, highlighting frustration, neutrality, or positivity.
+
+Total Reviews
+Indicates customer engagement.
+Higher review volume suggests customers are actively interacting with the platform again.
+<img width="1303" height="732" alt="Customer_Feedback_and_Sentiment" src="https://github.com/user-attachments/assets/3ed35bed-e04a-443d-988b-e8ddd761ade2" />
 
 ## Key Insights
 
