@@ -88,6 +88,7 @@ Average Rating
 Total Reviews
 
 All measures were tested across slicers and visuals to ensure correct filter context.
+<img width="1778" height="372" alt="image" src="https://github.com/user-attachments/assets/74572ab0-7e35-44c5-b307-7b406a6259bf" />
 
 ## Dashboard Pages
 Page 1: Executive Overview
